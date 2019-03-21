@@ -1,4 +1,4 @@
-# Lab 9
+# Lab 9 - PID's Rockey Road
 
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
